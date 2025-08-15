@@ -1,0 +1,53 @@
+# 心语日记应用配置文件
+app:
+  name: "心语日记"
+  version: "1.0.0"
+  window:
+    title: "心语日记 - MoodCanvas"
+    width: 1000
+    height: 700
+    min_width: 800
+    min_height: 600
+    resizable: true
+
+database:
+  driver: "sqlite3"
+  path: "./data/mood_diary.db"
+  max_connections: 10
+  connection_timeout: 30
+
+security:
+  password_min_length: 6
+  encryption_key_length: 32
+  session_timeout: 3600
+
+ui:
+  theme:
+    default: "auto"
+    colors:
+      happy: "#FFD700"
+      sad: "#87CEEB"
+      angry: "#FF6B6B"
+      calm: "#98FB98"
+      excited: "#FFA500"
+      anxious: "#DDA0DD"
+      neutral: "#F5F5DC"
+  font:
+    default_size: 14
+    title_size: 18
+    small_size: 12
+
+export:
+  formats:
+    - "pdf"
+    - "docx"
+    - "png"
+    - "jpg"
+  default_path: "./exports"
+  max_file_size: 10485760  # 10MB
+
+logging:
+  level: "info"
+  file: "./logs/app.log"
+  max_size: 10485760  # 10MB
+  max_backups: 5
