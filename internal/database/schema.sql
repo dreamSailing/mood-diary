@@ -64,7 +64,7 @@ CREATE TABLE IF NOT EXISTS user_settings (
 CREATE INDEX IF NOT EXISTS idx_user_settings_user_id ON user_settings(user_id);
 
 -- 插入默认数据
--- 注意：实际使用时，密码哈希应该通过bcrypt生成
+-- 演示用户密码为公开示例 123456，仅用于本地演示，不是真实用户密码。
 INSERT OR IGNORE INTO users (id, password_hash) VALUES (1, '$2a$10$2kiYUcMhE0n4QrgX/enP4O71OIGQ7UXnoZNqIXcTTDA62BbPGifcC');
 
 -- 插入默认用户设置

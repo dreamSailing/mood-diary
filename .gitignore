@@ -1,0 +1,16 @@
+# Compiled binaries and local build output
+*.exe
+tmp/
+
+# SQLite databases. The demo seed at data/mood_diary.db is tracked
+# and only contains the public demo password 123456.
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+!data/mood_diary.db
+
+# Runtime logs and exports
+logs/
+exports/
+*.log
